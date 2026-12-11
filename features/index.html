@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PAiGE - System Features &amp; Operational Capabilities</title>
-  
+
   <link rel="apple-touch-icon" href="../assets/apple-touch-logo.png">
-  <link rel="icon" type="image/png" href="apple-touch-logo.png">
+  <link rel="icon" type="image/png" href="../assets/apple-touch-logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,15 +77,15 @@
       flex: 1;
       max-width: 1280px;
       margin: 0 auto;
-      padding: 4rem 2rem;
+      padding: 3.25rem 2rem 4rem 2rem;
       width: 100%;
     }
 
     /* Hero Section */
     .features-hero {
       text-align: center;
-      max-width: 800px;
-      margin: 0 auto 5rem auto;
+      max-width: 840px;
+      margin: 0 auto 3.25rem auto;
     }
 
     .category-badge {
@@ -96,26 +96,35 @@
       border: 1px solid rgba(128, 230, 0, 0.3);
       padding: 4px 14px;
       border-radius: 20px;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 800;
       color: #80E600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.1rem;
     }
 
     .features-hero h1 {
-      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-size: clamp(1.8rem, 2.9vw, 2.35rem);
       font-weight: 900;
       line-height: 1.15;
-      margin-bottom: 1.25rem;
+      margin-bottom: 0.9rem;
       letter-spacing: -0.02em;
     }
 
     .features-hero p {
       color: #a1a1aa;
-      font-size: 1.1rem;
-      line-height: 1.6;
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.75rem;
+      color: #ffffff;
     }
 
     /* Grid Layout - 3 Column Layout */
@@ -123,14 +132,14 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 2rem;
-      margin-bottom: 5rem;
+      margin-bottom: 4.5rem;
     }
 
     .feature-card {
       background: #0d0d0d;
       border: 1px solid #1f1f1f;
       border-radius: 16px;
-      padding: 2.5rem;
+      padding: 2.25rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -173,35 +182,36 @@
       color: #ffb703;
       background: rgba(255, 183, 3, 0.1);
       border: 1px solid rgba(255, 183, 3, 0.3);
-      padding: 3px 10px;
+      padding: 4px 10px;
       border-radius: 12px;
       letter-spacing: 0.06em;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .feature-card h3 {
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       font-weight: 800;
       margin-bottom: 0.75rem;
       line-height: 1.3;
     }
 
     .feature-card p {
-      color: #71717a;
+      color: #a1a1aa;
       font-size: 0.95rem;
       line-height: 1.6;
-      margin-bottom: 1.5rem;
     }
 
     /* Status Indicators for LED Card */
     .led-indicators {
-      display: flex;
-      gap: 0.75rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem 1rem;
       background: #121212;
       padding: 0.85rem 1rem;
       border-radius: 8px;
       border: 1px solid #222;
-      flex-wrap: wrap;
+      margin-top: 1.25rem;
     }
 
     .led-item {
@@ -213,34 +223,63 @@
       color: #a1a1aa;
     }
 
-    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
     .dot-green { background-color: #80E600; box-shadow: 0 0 8px #80E600; }
-    .dot-amber { background-color: #ffb703; box-shadow: 0 0 8px #ffb703; }
+    .dot-yellow { background-color: #facc15; box-shadow: 0 0 8px #facc15; }
+    .dot-amber { background-color: #f97316; box-shadow: 0 0 8px #f97316; }
     .dot-red { background-color: #ff0055; box-shadow: 0 0 8px #ff0055; }
 
-    /* Interactive Preview Block */
-    .interactive-preview {
+    /* Software CTA Block */
+    .software-cta {
       background: #0a0a0a;
       border: 1px solid #1a1a1a;
       border-radius: 20px;
-      padding: 3rem 2rem;
+      padding: 3.25rem 2rem;
       text-align: center;
     }
 
-    .preview-placeholder {
-      width: 100%;
-      max-width: 900px;
-      height: 400px;
-      margin: 2rem auto 0 auto;
-      background: radial-gradient(circle, #152207 0%, #050505 80%);
-      border: 1px dashed #2a2a2a;
-      border-radius: 12px;
-      display: flex;
-      flex-direction: column;
+    .software-cta h2 {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .software-cta p {
+      color: #a1a1aa;
+      font-size: 1rem;
+      line-height: 1.55;
+      max-width: 540px;
+      margin: 0 auto 2rem auto;
+    }
+
+    .btn-cta {
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 1rem;
-      color: #71717a;
+      gap: 0.65rem;
+      background-color: #80E600;
+      color: #050505;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 999px;
+      box-shadow: 0 0 24px rgba(128, 230, 0, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 32px rgba(128, 230, 0, 0.55);
     }
 
     /* Footer */
@@ -292,109 +331,133 @@
 
   <main>
     <section class="features-hero">
-      <div class="category-badge">System Capabilities</div>
-      <h1>Designed for Frontline Execution</h1>
-      <p>Explore how PAiGE bridges communication between manufacturing plant floors, field technicians, and management dispatch.</p>
+      <div class="category-badge">Shop-Floor Operations</div>
+      <h1>One Bay Station. Two-Way Accountability.</h1>
+      <p>PIN-attributed bay stations for change orders, task tracking, and exception routing.</p>
     </section>
 
-   <section class="capabilities-grid">
-  <!-- Row 1: Core Operations -->
-  <div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-tower-cell"></i></div>
-      <h3>Push-to-Talk &amp; Instant Voice</h3>
-      <p>Instantaneous channel dispatch designed for rugged high-noise environments with direct push-to-talk capability.</p>
-    </div>
-  </div>
-
-<div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-sliders"></i></div>
-      <h3>Command Center &amp; Task Tracking</h3>
-      <p>Real-time device status, digital shift task tracking, and role-based user profile management controlled from a single centralized web console with automated audit logs.</p>
-    </div>
-  </div>
-
-  <div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
-      <h3>Custom Alert Audio, Haptics &amp; LEDs</h3>
-      <p>Configure distinct audio profiles, custom vibration haptics, and bright LED status tracking to instantly signal machine states, line stoppages, and priority tasks in high-noise environments.</p>
-    </div>
-    <div class="led-indicators">
-      <div class="led-item"><span class="dot dot-green"></span> Operational</div>
-      <div class="led-item"><span class="dot dot-amber"></span> Maintenance</div>
-      <div class="led-item"><span class="dot dot-red"></span> Stoppage</div>
-    </div>
-  </div>
-
-  <!-- Row 2: Infrastructure & Standards -->
-<div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-      <h3>ISA-18.2 Aligned Alerting &amp; Visual Safety</h3>
-      <p>Eliminate alarm fatigue with structured 4-tier routing (Info to Critical). Integrates required worker acknowledgments, status replies, and ANSI Z535 visual safety color tiers to ensure critical change orders and line stoppages demand immediate acknowledgment.</p>
-    </div>
-  </div>
-
-  <div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
-      <h3>Rugged Device Fleet Management</h3>
-      <p>Purpose-built Android hardware provisioned, locked down, and managed remotely over cellular or plant Wi-Fi networks.</p>
-    </div>
-  </div>
-
-  <div class="feature-card">
-    <div>
-      <div class="card-icon"><i class="fa-solid fa-signal"></i></div>
-      <h3>Cellular &amp; LTE Carrier Independence</h3>
-      <p>Eliminate Wi-Fi dead zones and IT bottlenecks. Devices operate seamlessly across nationwide LTE networks and multi-building industrial campuses without requiring access to local plant Wi-Fi.</p>
-    </div>
-  </div>
-
-  <!-- Row 3: Platform Roadmap -->
-  <div class="feature-card">
-    <div>
-      <div class="card-header">
-        <div class="card-icon"><i class="fa-solid fa-language"></i></div>
-        <span class="badge-roadmap">Roadmap</span>
+    <h2 class="section-heading">Core Capabilities</h2>
+    <section class="capabilities-grid">
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Shared Bay Stations &amp; PIN Attribution</h3>
+          <p>Deploy a rugged Android station per bay, line, or work cell. Multiple operators across shifts share the station and log acknowledgments, task updates, and completions under their own PIN or badge ID.</p>
+        </div>
       </div>
-      <h3>Talk-to-Translate</h3>
-      <p>Break down multi-lingual shift barriers. Speak in your native tongue while PAiGE transcribes and translates real-time audio streams for receiving crew members.</p>
-    </div>
-  </div>
 
-  <div class="feature-card">
-    <div>
-      <div class="card-header">
-        <div class="card-icon"><i class="fa-solid fa-person-falling-burst"></i></div>
-        <span class="badge-roadmap">Roadmap</span>
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
+          <h3>Change Orders &amp; Task Lifecycle</h3>
+          <p>Ensure urgent directives, spec changes, and hot priorities don't get lost between a desk and the floor. Track every item from delivery and acknowledgment through active work and completion—built to complement your manufacturing execution system rather than replace it.</p>
+        </div>
       </div>
-      <h3>Man-Down &amp; Motion Telemetry</h3>
-      <p>Sensor-driven worker safety monitoring. Prolonged inactivity, freefall, or sudden impact automatically triggers priority alerts with location data to safety leads.</p>
-    </div>
-  </div>
 
-  <div class="feature-card">
-    <div>
-      <div class="card-header">
-        <div class="card-icon"><i class="fa-solid fa-bell"></i></div>
-        <span class="badge-roadmap">Roadmap</span>
-      </div>
-      <h3>Admin Panic Escalation</h3>
-      <p>One-touch emergency override. Instantly cuts through routine channel traffic to broadcast site-wide emergency audio and coordinates directly to all system admins.</p>
-    </div>
+      <div class="feature-card">
+  <div>
+    <div class="card-icon"><i class="fa-solid fa-bell"></i></div>
+    <h3>One-Touch Help Button &amp; Exception Routing</h3>
+    <p>Give floor operators a dedicated physical button to flag equipment issues, quality holds, line stoppages, or material shortages—no unlocking screens or pulling off gloves. One press tags the bay and routes the alert straight to the right supervisor, maintenance tech, or material handler.</p>
   </div>
+</div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-volume-high"></i></div>
+          <h3>High-Noise Audio, Haptics &amp; LEDs</h3>
+          <p>Built for loud production environments. Distinct and repetitive audio tones, strong vibration alerts, and bright LED indicators help operators catch urgent updates over machinery and hearing protection.</p>
+        </div>
+        <div class="led-indicators">
+          <div class="led-item"><span class="dot dot-green"></span> Info / No Action</div>
+          <div class="led-item"><span class="dot dot-yellow"></span> Dispatch / Normal</div>
+          <div class="led-item"><span class="dot dot-amber"></span> Priority / Action</div>
+          <div class="led-item"><span class="dot dot-red"></span> Critical / Escalate</div>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+          <h3>Command Center &amp; Audit Trail</h3>
+          <p>Manage bays, devices, users, and active tasks from one web console. Every dispatch, acknowledgment, status change, and exception is recorded with timestamps for clear shop-floor accountability.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-tower-cell"></i></div>
+          <h3>Flexible Network &amp; Managed Hardware</h3>
+          <p>Run on plant Wi-Fi or nationwide LTE cellular to work around dead zones and multi-building layouts, using tested rugged Android hardware that stays locked down to PAiGE.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-walkie-talkie"></i></div>
+          <h3>Optional Mobile &amp; Wearable Units</h3>
+          <p>Add personal rugged devices or wearables selectively for mobile workers—floor leads, maintenance techs, or material handlers—to ensure all operational roles are covered.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+          <h3>Instant Voice &amp; Push-to-Talk</h3>
+          <p>Built for gloved hands and moving lines. Operators press one physical button to talk—no pulling off PPE, unlocking a screen, or stopping work to type a message. Fast voice dispatch on the same rugged bay hardware, without maintaining a separate radio system.</p>
+        </div>
+      </div>
+
+ <div class="feature-card">
+  <div>
+    <div class="card-icon"><i class="fa-solid fa-arrows-up-to-line"></i></div>
+    <h3>Automatic Escalation Rules</h3>
+    <p>Critical alerts and bay exceptions don't get buried in silence. When a priority notice goes unacknowledged past your time threshold, PAiGE automatically bumps it to the next lead or shift supervisor until someone claims ownership.</p>
+  </div>
+</div>
 </section>
 
-    <section class="interactive-preview">
-      <h2>Command Center Interface</h2>
-      <p style="color: #a1a1aa; margin-top: 0.5rem;">Live operational control panel overview</p>
-      <div class="preview-placeholder">
-        <i class="fa-solid fa-desktop fa-3x" style="color: #80E600;"></i>
-        <p>Interactive Control Panel Preview</p>
+    <h2 class="section-heading">Future Roadmap</h2>
+    <section class="capabilities-grid">
+<div class="feature-card">
+  <div>
+    <div class="card-header">
+      <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <span class="badge-roadmap">In Development</span>
+    </div>
+    <h3>Shift Analytics &amp; Response Reporting</h3>
+    <p>Track acknowledgment speeds, recurring bay bottlenecks, and exception trends across shifts so plant leads can spot downtime patterns and prove ROI.</p>
+  </div>
+</div>
+           <div class="feature-card">
+        <div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-language"></i></div>
+            <span class="badge-roadmap">Planned</span>
+          </div>
+          <h3>Multi-Language Voice Translation</h3>
+          <p>Real-time speech transcription and translation across languages to support multilingual shift crews.</p>
+        </div>
       </div>
+
+      <div class="feature-card">
+        <div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
+            <span class="badge-roadmap">Planned</span>
+          </div>
+          <h3>ERP &amp; MES Workflow Triggers</h3>
+          <p>Automated hooks into existing production or scheduling systems so key change orders or work-order updates fire bay alerts automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="software-cta">
+      <h2>Test Drive the Command Center Software</h2>
+      <p>Explore the live cloud dispatch console and interactive interface in your browser right now.</p>
+      <a href="../dashboard#demo" class="btn-cta">
+        <i class="fa-solid fa-play"></i> Launch Demo Console
+      </a>
     </section>
   </main>
 
