@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PAiGE - Frontline &amp; Industrial Communications</title>
-  <meta property="og:image" content="hero-photo.webp">
-  
+  <title>PAiGE - Rugged Alert Stations for Plant Floors</title>
+  <meta property="og:image" content="https://paigelink.com/hero-photo.webp">
+
   <link rel="apple-touch-icon" href="apple-touch-logo.png">
   <link rel="icon" type="image/svg+xml" href="apple-touch-logo.svg">
 
@@ -34,7 +34,7 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-  /* Top Navigation Header Bar */
+    /* Top Navigation Header Bar */
     header {
       background-color: #000000;
       display: flex;
@@ -53,13 +53,13 @@
       flex: 1;
     }
 
-.logo-img {
-  height: 48px; /* Bumped up from 40px for stronger visual presence */
-  width: auto;
-  display: block;
-  object-fit: contain;
-  transform: translateY(-2px);
-}
+    .logo-img {
+      height: 48px; /* Bumped up from 40px for stronger visual presence */
+      width: auto;
+      display: block;
+      object-fit: contain;
+      transform: translateY(-2px);
+    }
 
     /* Centered Software, Features, Hardware, and Contact Links */
     .header-main-nav {
@@ -169,13 +169,14 @@
       100% { opacity: 1; }
     }
 
-    .hero-text-block h1 {
+        .hero-text-block h1 {
       font-size: clamp(2.2rem, 4vw, 3.5rem);
       font-weight: 800;
       line-height: 1.15;
       letter-spacing: -0.01em;
       color: #ffffff;
       margin-bottom: 1.75rem;
+      text-wrap: balance;
     }
 
     .btn-primary-demo {
@@ -485,28 +486,28 @@
   <main>
     <section class="hero-content">
       <div class="hero-text-block">
-        
+
         <div class="coming-soon-badge">
-          <span class="status-dot">●</span> NOW PILOTING WITH INDUSTRIAL PARTNERS
+          <span class="status-dot">●</span> NOW SCHEDULING ON-SITE PILOTS
         </div>
 
-        <h1>Modernizing Frontline &amp; Industrial Floor Communication</h1>
+        <h1>Rugged Alert Stations for Plant Floors</h1>
 
-        <a href="../dashboard#demo" class="btn-primary-demo" id="demoBtn">
+        <a href="dashboard/#demo" class="btn-primary-demo" id="demoBtn">
           <span class="pulse-ring"></span>
           <i class="fa-solid fa-play"></i> LAUNCH DEMO COMMAND CENTER
         </a>
 
         <form class="email-signup-form" id="leadForm">
-          <input 
-            type="email" 
-            id="emailInput" 
-            class="email-input" 
-            placeholder="Enter your email for updates..." 
-            required 
+          <input
+            type="email"
+            id="emailInput"
+            class="email-input"
+            placeholder="Enter your work email..."
+            required
           />
-          <button type="submit" class="submit-btn" id="submitBtn">CONTACT</button>
-          
+          <button type="submit" class="submit-btn" id="submitBtn">REQUEST PILOT</button>
+
           <div class="form-success-msg" id="successMsg">
             <i class="fa-solid fa-circle-check" style="margin-right: 6px;"></i> Thank you! We'll be in touch shortly.
           </div>
@@ -515,11 +516,11 @@
     </section>
 
     <section class="hero-image-container">
-      <img 
-        src="hero-photo.webp" 
-        fetchpriority="high" 
-        loading="eager" 
-        alt="Shop floor comms device diagram" 
+      <img
+        src="hero-photo.webp"
+        fetchpriority="high"
+        loading="eager"
+        alt="Shop floor bay station device diagram"
         class="hero-image"
       />
     </section>
@@ -592,7 +593,10 @@
     };
 
     if (demoBtn) {
-      demoBtn.addEventListener('click', launchDemo);
+      demoBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        launchDemo();
+      });
     }
 
     // Auto-launch if someone opens paigelink.com/#demo directly
@@ -627,7 +631,7 @@
 
       } catch (error) {
         console.error("Error submitting lead: ", error);
-        submitBtn.innerText = "CONTACT";
+        submitBtn.innerText = "REQUEST PILOT";
         submitBtn.disabled = false;
         alert("There was an issue submitting your request. Please try again.");
       }
