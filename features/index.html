@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PAiGE - System Features &amp; Operational Capabilities</title>
 
-  <link rel="apple-touch-icon" href="../assets/apple-touch-logo.webp">
-  <link rel="icon" type="image/png" href="../assets/apple-touch-logo.webp">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-logo.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/apple-touch-logo.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -284,18 +284,76 @@
 
     /* Footer */
     footer {
+      width: 100%;
       background-color: #0d0d0d;
       border-top: 1px solid #1f1f1f;
-      padding: 2rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-brand-section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.75rem 1.5rem 1rem 1.5rem;
+      background-color: #0d0d0d;
+      gap: 1rem;
+    }
+
+    .footer-green-logo {
+      height: 110px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .social-icon {
+      color: #71717a;
+      font-size: 1.25rem;
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .social-icon:hover {
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      width: 100%;
+      max-width: 1200px;
+      padding: 1rem 2rem 1.25rem 2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       color: #52525b;
       font-size: 0.8rem;
+      border-top: 1px solid #18181b;
     }
 
-    footer a { color: #52525b; text-decoration: none; }
-    footer a:hover { color: #a1a1aa; }
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    .footer-bottom-links a {
+      color: #52525b;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-bottom-links a:hover {
+      color: #a1a1aa;
+    }
 
     @media (max-width: 1024px) {
       .capabilities-grid { grid-template-columns: repeat(2, 1fr); }
@@ -304,7 +362,11 @@
     @media (max-width: 768px) {
       .capabilities-grid { grid-template-columns: 1fr; }
       header { flex-direction: column; gap: 1rem; padding: 1.25rem 1.5rem; }
-      footer { flex-direction: column; gap: 1rem; text-align: center; }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 0.75rem;
+        text-align: center;
+      }
     }
   </style>
 </head>
@@ -325,7 +387,7 @@
     </nav>
 
     <nav class="header-utility-nav">
-      <a href="../dashboard#demo" class="nav-link-admin">Admin Login</a>
+      <a href="../admin/index.html" class="nav-link-admin">Admin Login</a>
     </nav>
   </header>
 
@@ -355,12 +417,12 @@
       </div>
 
       <div class="feature-card">
-  <div>
-    <div class="card-icon"><i class="fa-solid fa-bell"></i></div>
-    <h3>One-Touch Help Button &amp; Exception Routing</h3>
-    <p>Give floor operators a dedicated physical button to flag equipment issues, quality holds, line stoppages, or material shortages—no unlocking screens or pulling off gloves. One press tags the bay and routes the alert straight to the right supervisor, maintenance tech, or material handler.</p>
-  </div>
-</div>
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-bell"></i></div>
+          <h3>One-Touch Help Button &amp; Exception Routing</h3>
+          <p>Give floor operators a dedicated physical button to flag equipment issues, quality holds, line stoppages, or material shortages—no unlocking screens or pulling off gloves. One press tags the bay and routes the alert straight to the right supervisor, maintenance tech, or material handler.</p>
+        </div>
+      </div>
 
       <div class="feature-card">
         <div>
@@ -408,28 +470,29 @@
         </div>
       </div>
 
- <div class="feature-card">
-  <div>
-    <div class="card-icon"><i class="fa-solid fa-arrows-up-to-line"></i></div>
-    <h3>Automatic Escalation Rules</h3>
-    <p>Critical alerts and bay exceptions don't get buried in silence. When a priority notice goes unacknowledged past your time threshold, PAiGE automatically bumps it to the next lead or shift supervisor until someone claims ownership.</p>
-  </div>
-</div>
-</section>
+      <div class="feature-card">
+        <div>
+          <div class="card-icon"><i class="fa-solid fa-arrows-up-to-line"></i></div>
+          <h3>Automatic Escalation Rules</h3>
+          <p>Critical alerts and bay exceptions don't get buried in silence. When a priority notice goes unacknowledged past your time threshold, PAiGE automatically bumps it to the next lead or shift supervisor until someone claims ownership.</p>
+        </div>
+      </div>
+    </section>
 
     <h2 class="section-heading">Future Roadmap</h2>
     <section class="capabilities-grid">
-<div class="feature-card">
-  <div>
-    <div class="card-header">
-      <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
-      <span class="badge-roadmap">In Development</span>
-    </div>
-    <h3>Shift Analytics &amp; Response Reporting</h3>
-    <p>Track acknowledgment speeds, recurring bay bottlenecks, and exception trends across shifts so plant leads can spot downtime patterns and prove ROI.</p>
-  </div>
-</div>
-           <div class="feature-card">
+      <div class="feature-card">
+        <div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <span class="badge-roadmap">In Development</span>
+          </div>
+          <h3>Shift Analytics &amp; Response Reporting</h3>
+          <p>Track acknowledgment speeds, recurring bay bottlenecks, and exception trends across shifts so plant leads can spot downtime patterns and prove ROI.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
         <div>
           <div class="card-header">
             <div class="card-icon"><i class="fa-solid fa-language"></i></div>
@@ -477,7 +540,7 @@
       <div class="footer-bottom-links">
         <a href="../privacy policy/index.html">Privacy Policy</a>
         <a href="../terms of service/index.html">Terms of Service</a>
-        <a href="index.html">Contact Us</a>
+        <a href="../contact/index.html">Contact Us</a>
       </div>
     </div>
   </footer>
